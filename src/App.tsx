@@ -73,23 +73,21 @@ export default function App() {
 
   // Determine view based on path and authentication state
   useEffect(() => {
-    if (currentPath === '/admin') {
-      if (currentUser && currentUser.role === 'admin') {
+    if (currentUser) {
+      if (currentUser.role === 'admin') {
         setCurrentView('admin');
       } else {
-        setCurrentView('login');
-      }
-    } else if (currentPath === '/user' || currentPath === '/login') {
-      if (currentUser) {
         setCurrentView('dashboard');
-      } else {
-        setCurrentView('login');
       }
-    } else if (currentPath === '/register') {
-      setCurrentView('register');
     } else {
-      // Default / or other paths
-      setCurrentView('landing');
+      if (currentPath === '/admin' || currentPath === '/user' || currentPath === '/login') {
+        setCurrentView('login');
+      } else if (currentPath === '/register') {
+        setCurrentView('register');
+      } else {
+        // Default / or other paths
+        setCurrentView('landing');
+      }
     }
   }, [currentPath, currentUser]);
 
@@ -99,16 +97,14 @@ export default function App() {
   };
 
   const handleNavigate = (view: 'landing' | 'login' | 'register' | 'dashboard' | 'admin') => {
-    if (view === 'admin') {
-      navigateToPath('/admin');
+    if (view === 'admin' || view === 'dashboard') {
+      navigateToPath('/user');
     } else if (view === 'login') {
       navigateToPath('/login');
     } else if (view === 'register') {
       navigateToPath('/register');
     } else if (view === 'landing') {
       navigateToPath('/');
-    } else if (view === 'dashboard') {
-      navigateToPath('/user');
     }
   };
 
@@ -131,11 +127,7 @@ export default function App() {
       setShowWelcome(true);
     }
 
-    if (user.role === 'admin') {
-      navigateToPath('/admin');
-    } else {
-      navigateToPath('/user');
-    }
+    navigateToPath('/user');
   };
 
   const handleRegisterSuccess = () => {

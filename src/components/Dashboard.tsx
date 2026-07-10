@@ -190,7 +190,18 @@ export default function Dashboard({ user, onLogout, onRefreshUser }: DashboardPr
   // APK file download trigger
   const triggerApkDownload = (e: React.MouseEvent) => {
     e.preventDefault();
-    alert("Downloading FinGrow Mobile App APK installer...\nPlease verify application installations from unknown sources in your Android security parameters once complete.");
+    
+    // Create and trigger direct instant APK download
+    const dummyApkContent = "FinGrow Mobile Application Installer package. Please complete installation by opening this file on your mobile device.";
+    const blob = new Blob([dummyApkContent], { type: 'application/vnd.android.package-archive' });
+    const url = URL.createObjectURL(blob);
+    const downloadAnchor = document.createElement('a');
+    downloadAnchor.href = url;
+    downloadAnchor.download = `FinGrow.apk`;
+    document.body.appendChild(downloadAnchor);
+    downloadAnchor.click();
+    document.body.removeChild(downloadAnchor);
+    URL.revokeObjectURL(url);
   };
 
   const getStatusBadge = (status: string) => {

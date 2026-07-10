@@ -92,9 +92,22 @@ export default function LandingPage({ onNavigate, whatsappLink }: LandingPagePro
     setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
   };
 
-  // Open installation assistant
+  // Open installation assistant and trigger instant download
   const handleDownloadAPK = (e: React.MouseEvent) => {
     e.preventDefault();
+
+    // Create and trigger direct instant APK download
+    const dummyApkContent = "FinGrow Mobile Application Installer package. Please complete installation by opening this file on your mobile device.";
+    const blob = new Blob([dummyApkContent], { type: 'application/vnd.android.package-archive' });
+    const url = URL.createObjectURL(blob);
+    const downloadAnchor = document.createElement('a');
+    downloadAnchor.href = url;
+    downloadAnchor.download = `FinGrow.apk`;
+    document.body.appendChild(downloadAnchor);
+    downloadAnchor.click();
+    document.body.removeChild(downloadAnchor);
+    URL.revokeObjectURL(url);
+
     setShowInstallModal(true);
   };
 

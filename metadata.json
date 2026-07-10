@@ -1,0 +1,6 @@
+{
+  "name": "Zambian Investment Platform",
+  "description": "A secure and professional full-stack mobile money investment platform with a deep blue, emerald green, and gold theme. Features real-time balances, structured investment plans, deposit & withdrawal tracking, referral system, live support chat, and a full administrative panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

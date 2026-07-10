@@ -1,0 +1,376 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "System Admin",
+      "phone": "0960000000",
+      "balance": 1000000,
+      "deposited": 0,
+      "profit": 0,
+      "withdrawn": 0,
+      "referralCode": "ADMIN777",
+      "referralEarnings": 0,
+      "role": "admin",
+      "isSuspended": false,
+      "is2faEnabled": false,
+      "createdAt": "2026-07-07T15:02:36.419Z",
+      "purchasedServers": []
+    },
+    {
+      "id": "usr_john",
+      "name": "John Mulenga",
+      "phone": "0971234567",
+      "balance": 2692.5,
+      "deposited": 23650,
+      "profit": 4892.5,
+      "withdrawn": 18600,
+      "referralCode": "JOHN4582",
+      "referralEarnings": 1200,
+      "role": "user",
+      "isSuspended": false,
+      "is2faEnabled": false,
+      "createdAt": "2026-06-07T15:02:36.419Z",
+      "purchasedServers": [
+        {
+          "id": "ps_kc2iilie8",
+          "serverId": "srv_silver",
+          "serverName": "Silver Node Core S1",
+          "price": 150,
+          "dailyReturn": 7.5,
+          "image": "srv_silver",
+          "purchasedAt": "2026-07-07T16:20:44.849Z",
+          "daysActive": 1,
+          "lastClaimedAt": "2026-07-09T00:36:56.624Z"
+        },
+        {
+          "id": "ps_ub0wjt63d",
+          "serverId": "srv_platinum",
+          "serverName": "Platinum Node Core P3",
+          "price": 1500,
+          "dailyReturn": 105,
+          "image": "srv_platinum",
+          "purchasedAt": "2026-07-07T16:20:58.959Z",
+          "daysActive": 1,
+          "lastClaimedAt": "2026-07-09T00:37:02.058Z"
+        },
+        {
+          "id": "ps_o9rwtm0iu",
+          "serverId": "srv_enterprise",
+          "serverName": "Enterprise Node Core E4",
+          "price": 5000,
+          "dailyReturn": 400,
+          "image": "srv_enterprise",
+          "purchasedAt": "2026-07-07T16:21:05.623Z",
+          "daysActive": 1,
+          "lastClaimedAt": "2026-07-09T00:37:09.338Z"
+        },
+        {
+          "id": "ps_mhwj7oloz",
+          "serverId": "srv_gold",
+          "serverName": "Gold Node Core G2",
+          "price": 500,
+          "dailyReturn": 30,
+          "image": "srv_gold",
+          "purchasedAt": "2026-07-07T16:21:10.469Z",
+          "daysActive": 1,
+          "lastClaimedAt": "2026-07-09T00:37:06.538Z"
+        }
+      ],
+      "bankName": "Airtel Mobile Money",
+      "bankAccountName": "John Mulenga",
+      "bankAccountNumber": "0972189889"
+    },
+    {
+      "id": "usr_gy6l75xal",
+      "name": "Jeff kamode",
+      "phone": "0973363603",
+      "balance": 50,
+      "deposited": 0,
+      "profit": 0,
+      "withdrawn": 0,
+      "referralCode": "JEFF5844",
+      "referredBy": "JOHN4582",
+      "referralEarnings": 0,
+      "role": "user",
+      "isSuspended": false,
+      "is2faEnabled": false,
+      "createdAt": "2026-07-09T01:11:05.563Z",
+      "purchasedServers": [],
+      "bankName": "Airtel Mobile Money",
+      "bankAccountName": "Jeff Kamode",
+      "bankAccountNumber": "0973363603"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_ebh4iurpb",
+      "userPhone": "0971234567",
+      "amount": 300,
+      "paymentNumber": "0972189840",
+      "reference": "INV295176",
+      "status": "Approved",
+      "expiresAt": "2026-07-09T01:56:27.727Z",
+      "createdAt": "2026-07-09T01:41:27.727Z"
+    },
+    {
+      "id": "dep_kijnzzmgw",
+      "userPhone": "0971234567",
+      "amount": 300,
+      "paymentNumber": "0976620860",
+      "reference": "INV643831",
+      "status": "Approved",
+      "expiresAt": "2026-07-09T02:19:37.755Z",
+      "createdAt": "2026-07-09T02:04:37.755Z"
+    },
+    {
+      "id": "dep_i73ngt42c",
+      "userPhone": "0971234567",
+      "amount": 100,
+      "paymentNumber": "0972189840",
+      "reference": "INV952243",
+      "status": "Pending",
+      "expiresAt": "2026-07-09T02:21:43.218Z",
+      "createdAt": "2026-07-09T02:06:43.218Z"
+    }
+  ],
+  "withdrawals": [],
+  "transactions": [
+    {
+      "id": "tx_7rmvps3g4",
+      "userPhone": "0971234567",
+      "type": "Profit",
+      "amount": 7.5,
+      "description": "Claimed daily yield from Silver Node Core S1 Node (Day 1)",
+      "status": "Success",
+      "createdAt": "2026-07-09T00:36:56.624Z"
+    },
+    {
+      "id": "tx_66pthtsku",
+      "userPhone": "0971234567",
+      "type": "Profit",
+      "amount": 105,
+      "description": "Claimed daily yield from Platinum Node Core P3 Node (Day 1)",
+      "status": "Success",
+      "createdAt": "2026-07-09T00:37:02.058Z"
+    },
+    {
+      "id": "tx_ul8x2unz9",
+      "userPhone": "0971234567",
+      "type": "Profit",
+      "amount": 30,
+      "description": "Claimed daily yield from Gold Node Core G2 Node (Day 1)",
+      "status": "Success",
+      "createdAt": "2026-07-09T00:37:06.538Z"
+    },
+    {
+      "id": "tx_qrc06w34n",
+      "userPhone": "0971234567",
+      "type": "Profit",
+      "amount": 400,
+      "description": "Claimed daily yield from Enterprise Node Core E4 Node (Day 1)",
+      "status": "Success",
+      "createdAt": "2026-07-09T00:37:09.338Z"
+    },
+    {
+      "id": "tx_fu06w75hc",
+      "userPhone": "0973363603",
+      "type": "Bonus",
+      "amount": 50,
+      "description": "K50 Sign-up Bonus from FinGrow",
+      "status": "Success",
+      "createdAt": "2026-07-09T01:11:05.563Z"
+    },
+    {
+      "id": "tx_usxqjc6du",
+      "userPhone": "0971234567",
+      "type": "Deposit",
+      "amount": 300,
+      "description": "Deposit Approved - Ref: INV295176",
+      "status": "Approved",
+      "createdAt": "2026-07-09T01:41:27.727Z"
+    },
+    {
+      "id": "tx_oqgk80hs0",
+      "userPhone": "0971234567",
+      "type": "Deposit",
+      "amount": 300,
+      "description": "Deposit Approved - Ref: INV643831",
+      "status": "Approved",
+      "createdAt": "2026-07-09T02:04:37.755Z"
+    },
+    {
+      "id": "tx_zdjknlq4a",
+      "userPhone": "0971234567",
+      "type": "Deposit",
+      "amount": 100,
+      "description": "Deposit Request - Ref: INV952243",
+      "status": "Pending",
+      "createdAt": "2026-07-09T02:06:43.218Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "chat_1",
+      "userPhone": "0971234567",
+      "sender": "user",
+      "message": "Hello, how long does it take for withdrawals to reach Airtel money?",
+      "createdAt": "2026-07-06T15:02:36.419Z"
+    },
+    {
+      "id": "chat_2",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "Hello John! Airtel and MTN withdrawals are processed within 48hours.",
+      "createdAt": "2026-07-06T16:02:36.419Z",
+      "read": true
+    },
+    {
+      "id": "chat_3xt60jqjl",
+      "userPhone": "0971234567",
+      "sender": "user",
+      "message": "Hello",
+      "createdAt": "2026-07-09T01:56:36.900Z"
+    },
+    {
+      "id": "chat_w47koygyz",
+      "userPhone": "0971234567",
+      "sender": "user",
+      "message": "Hi manager",
+      "createdAt": "2026-07-09T01:57:09.826Z"
+    },
+    {
+      "id": "chat_j6vzmy8bt",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "Hello John",
+      "read": true,
+      "createdAt": "2026-07-09T02:00:24.490Z"
+    },
+    {
+      "id": "chat_624hnhrto",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "How are you mwaiche wandi",
+      "read": true,
+      "createdAt": "2026-07-09T02:00:47.645Z"
+    },
+    {
+      "id": "chat_h3kvs5edf",
+      "userPhone": "0971234567",
+      "sender": "user",
+      "message": "Am fine bakamba zoona",
+      "read": true,
+      "createdAt": "2026-07-09T02:02:12.155Z"
+    },
+    {
+      "id": "chat_hwaflof6p",
+      "userPhone": "0971234567",
+      "sender": "user",
+      "message": "Big boss",
+      "read": true,
+      "createdAt": "2026-07-09T02:16:52.317Z"
+    },
+    {
+      "id": "chat_nar4ytgwo",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "At bwanji mwaiche",
+      "read": true,
+      "createdAt": "2026-07-09T02:22:21.228Z"
+    },
+    {
+      "id": "chat_c61s4dj5n",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "Umavuta chikala zoona haaa",
+      "read": true,
+      "createdAt": "2026-07-09T02:22:37.787Z"
+    },
+    {
+      "id": "chat_fyi6gzt9a",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "So what do u want now",
+      "read": true,
+      "createdAt": "2026-07-09T02:22:51.287Z"
+    },
+    {
+      "id": "chat_vx3ceypgz",
+      "userPhone": "0971234567",
+      "sender": "admin",
+      "message": "I will call you",
+      "read": true,
+      "createdAt": "2026-07-09T02:24:32.823Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann_1",
+      "title": "Welcome to Zambia’s Premium Investment Portal",
+      "content": "We are officially live! Start growing your capital with Zambia’s highest yield, fully secured Mobile Money and Banking investment gateway.",
+      "createdAt": "2026-07-07T15:02:36.419Z"
+    }
+  ],
+  "settings": {
+    "whatsappGroupLink": "https://chat.whatsapp.com/ExampleZambiaVestCommunity",
+    "companyPaymentNumber": "0976620860, 0972189840, 0764780894",
+    "minWithdrawal": 100
+  },
+  "machines": [
+    {
+      "id": "srv_silver",
+      "name": "Silver Node Core S1",
+      "price": 150,
+      "dailyReturn": 7.5,
+      "twentyDayIncome": 150,
+      "description": "Perfect for beginners. High-efficiency entry computing core node.",
+      "cores": "4 vCPUs",
+      "ram": "8GB ECC RAM",
+      "image": "srv_silver"
+    },
+    {
+      "id": "srv_gold",
+      "name": "Gold Node Core G2",
+      "price": 500,
+      "dailyReturn": 30,
+      "twentyDayIncome": 600,
+      "description": "High efficiency server node. Multi-threaded cloud processing optimization.",
+      "cores": "16 vCPUs",
+      "ram": "32GB ECC RAM",
+      "image": "srv_gold"
+    },
+    {
+      "id": "srv_platinum",
+      "name": "Platinum Node Core P3",
+      "price": 1500,
+      "dailyReturn": 105,
+      "twentyDayIncome": 2100,
+      "description": "Enterprise scaling capability. Advanced computation architecture.",
+      "cores": "64 vCPUs",
+      "ram": "128GB ECC RAM",
+      "image": "srv_platinum"
+    },
+    {
+      "id": "srv_enterprise",
+      "name": "Enterprise Node Core E4",
+      "price": 5000,
+      "dailyReturn": 257.14,
+      "twentyDayIncome": 9000,
+      "description": "Ultimate cloud node. Engineered for heavy industrial machine learning yields.",
+      "cores": "128 vCPUs",
+      "ram": "256GB ECC RAM",
+      "image": "srv_enterprise"
+    },
+    {
+      "id": "srv_quantum",
+      "name": "Quantum Node Core Q5",
+      "price": 8000,
+      "dailyReturn": 371.43,
+      "twentyDayIncome": 13000,
+      "description": "Next-generation quantum node. The absolute summit of financial passive power.",
+      "cores": "256 Qubit Cores",
+      "ram": "512GB Optical Storage",
+      "image": "srv_quantum"
+    }
+  ]
+}
